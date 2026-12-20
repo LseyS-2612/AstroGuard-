@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1,ROC-AUC
+Dummy,0.941,0.0,0.0,0.0,0.5
+LogisticRegression,0.9394,0.468,0.1859,0.2661,0.9227
+LogisticRegression_Balanced,0.8571,0.2847,0.9393,0.437,0.9277
+GaussianNB,0.809,0.2247,0.9119,0.3605,0.9004

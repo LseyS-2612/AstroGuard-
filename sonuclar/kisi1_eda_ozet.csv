@@ -1,0 +1,16 @@
+,Veri Tipi,Eksik Sayisi,Eksik Orani (%)
+pha,str,135,0.31
+H,float64,9,0.02
+diameter,float64,42155,97.13
+albedo,float64,42197,97.22
+e,float64,0,0.0
+a,float64,0,0.0
+q,float64,0,0.0
+i,float64,0,0.0
+om,float64,0,0.0
+w,float64,0,0.0
+ma,float64,0,0.0
+ad,float64,0,0.0
+n,float64,0,0.0
+per,float64,0,0.0
+class,str,0,0.0
